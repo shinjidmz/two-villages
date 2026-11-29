@@ -15,6 +15,14 @@ body{margin:0;background:#141210}
 a{color:#F4EFE6}a:hover{color:#E8B48F}
 .tile img{transition:transform .6s ease}.tile:hover img{transform:scale(1.04)}
 .face img{transition:transform .4s ease}.face:hover img{transform:scale(1.05)}
+.dirs{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:26px 14px;justify-items:center}
+.dir{position:relative;display:block;width:76px;height:76px;text-decoration:none;outline:none}
+.dir .c{display:block;width:76px;height:76px;border-radius:50%;box-sizing:border-box;transition:transform .35s ease,box-shadow .35s ease}
+.dir:hover,.dir:focus-visible{z-index:5}
+.dir:hover .c,.dir:focus-visible .c{transform:scale(1.9);box-shadow:0 12px 32px rgba(0,0,0,.65)}
+.dir .lab{position:absolute;top:118px;left:50%;transform:translateX(-50%);opacity:0;pointer-events:none;white-space:nowrap;transition:opacity .3s ease;background:rgba(20,18,16,.94);border:1px solid #3A352F;padding:8px 14px;border-radius:10px;text-align:center;font-size:13px;line-height:1.55;z-index:6}
+.dir:hover .lab,.dir:focus-visible .lab{opacity:1}
+@media (max-width:600px){.dir,.dir .c{width:58px;height:58px}.dirs{grid-template-columns:repeat(auto-fill,minmax(52px,1fr))}.dir .lab{top:92px}}
 </style>
 <style>img{max-width:100%}html{scroll-behavior:smooth}</style>
 </head>
@@ -40,45 +48,42 @@ a{color:#F4EFE6}a:hover{color:#E8B48F}
 </section>
 <section aria-label="Filmmakers with us" style="max-width: 1200px; margin: 0 auto; padding: 72px clamp(20px, 6vw, 96px) 8px">
 <p style="margin: 0 0 32px; font-size: 13px; letter-spacing: 0.16em; color: #E8B48F">Filmmakers with us</p>
-<div style="display: flex; flex-wrap: wrap; gap: 36px 44px">
-<a class="face" href="https://search.naver.com/search.naver?where=nexearch&amp;sm=top_hty&amp;fbm=0&amp;ie=utf8&amp;query=%EC%8B%A0%EC%A7%80%EC%8A%B9%EA%B0%90%EB%8F%85+&amp;ackey=4pvx37of" target="_blank" rel="noopener" style="display: flex; flex-direction: column; align-items: center; gap: 4px; width: 168px; text-decoration: none; text-align: center">
-<img loading="lazy" src="images/dir_shin.jpg" alt="Filmmaker Shin Jiseung" style="width: 148px; height: 148px; border-radius: 50%; object-fit: cover; border: 2px solid #E8B48F; margin-bottom: 12px">
-<span style="font-family: 'Noto Serif KR', serif; font-size: 20px; font-weight: 600; color: #F4EFE6">Shin Jiseung</span>
-<span style="font-size: 14px; color: #C9BFB0">Shin Jiseung</span>
-<span style="margin-top: 6px; font-size: 12px; letter-spacing: 0.1em; padding: 3px 10px; border: 1px solid #5A5248; border-radius: 999px; color: #E4DCCF">KR · Korea</span>
-<span style="margin-top: 8px; font-size: 13px; color: #E8B48F">See the films →</span>
+<div class="dirs">
+<a class="dir" href="https://search.naver.com/search.naver?where=nexearch&amp;sm=top_hty&amp;fbm=0&amp;ie=utf8&amp;query=%EC%8B%A0%EC%A7%80%EC%8A%B9%EA%B0%90%EB%8F%85+&amp;ackey=4pvx37of" target="_blank" rel="noopener">
+<img loading="lazy" class="c" src="images/dir_shin.jpg" alt="Shin Jiseung" style="object-fit: cover; border: 2px solid #E8B48F">
+<span class="lab"><strong style="font-family: 'Noto Serif KR', serif; font-size: 16px; color: #F4EFE6">Shin Jiseung</strong><br><span style="color: #C9BFB0">KR · Korea</span><br><span style="color: #E8B48F">See the films →</span></span>
 </a>
-<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; width: 168px; text-align: center">
-<span aria-hidden="true" style="width: 148px; height: 148px; border-radius: 50%; background: #2A2622; border: 2px solid #3A352F; margin-bottom: 12px; box-sizing: border-box"></span>
-<span style="font-family: 'Noto Serif KR', serif; font-size: 18px; color: #9C9284">[Filmmaker name]</span>
-<span style="margin-top: 6px; font-size: 12px; letter-spacing: 0.1em; padding: 3px 10px; border: 1px solid #3A352F; border-radius: 999px; color: #9C9284">[Country]</span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">02</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">03</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">04</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">05</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">06</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">07</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">08</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">09</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">10</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">11</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">12</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">13</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">14</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">15</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">16</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">17</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">18</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">19</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">20</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">21</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">22</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">23</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">24</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">25</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">26</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">27</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">28</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">29</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
+<span class="dir" tabindex="0"><span class="c" style="background: #2A2622; border: 1.5px solid #3A352F"></span><span class="lab"><span style="color: #C9BFB0">30</span><br><span style="color: #9C9284">Waiting for the filmmaker of this seat</span></span></span>
 </div>
-<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; width: 168px; text-align: center">
-<span aria-hidden="true" style="width: 148px; height: 148px; border-radius: 50%; background: #2A2622; border: 2px solid #3A352F; margin-bottom: 12px; box-sizing: border-box"></span>
-<span style="font-family: 'Noto Serif KR', serif; font-size: 18px; color: #9C9284">[Filmmaker name]</span>
-<span style="margin-top: 6px; font-size: 12px; letter-spacing: 0.1em; padding: 3px 10px; border: 1px solid #3A352F; border-radius: 999px; color: #9C9284">[Country]</span>
-</div>
-<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; width: 168px; text-align: center">
-<span aria-hidden="true" style="width: 148px; height: 148px; border-radius: 50%; background: #2A2622; border: 2px solid #3A352F; margin-bottom: 12px; box-sizing: border-box"></span>
-<span style="font-family: 'Noto Serif KR', serif; font-size: 18px; color: #9C9284">[Filmmaker name]</span>
-<span style="margin-top: 6px; font-size: 12px; letter-spacing: 0.1em; padding: 3px 10px; border: 1px solid #3A352F; border-radius: 999px; color: #9C9284">[Country]</span>
-</div>
-<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; width: 168px; text-align: center">
-<span aria-hidden="true" style="width: 148px; height: 148px; border-radius: 50%; background: #2A2622; border: 2px solid #3A352F; margin-bottom: 12px; box-sizing: border-box"></span>
-<span style="font-family: 'Noto Serif KR', serif; font-size: 18px; color: #9C9284">[Filmmaker name]</span>
-<span style="margin-top: 6px; font-size: 12px; letter-spacing: 0.1em; padding: 3px 10px; border: 1px solid #3A352F; border-radius: 999px; color: #9C9284">[Country]</span>
-</div>
-<div style="display: flex; flex-direction: column; align-items: center; gap: 4px; width: 168px; text-align: center">
-<span aria-hidden="true" style="width: 148px; height: 148px; border-radius: 50%; background: #2A2622; border: 2px solid #3A352F; margin-bottom: 12px; box-sizing: border-box"></span>
-<span style="font-family: 'Noto Serif KR', serif; font-size: 18px; color: #9C9284">[Filmmaker name]</span>
-<span style="margin-top: 6px; font-size: 12px; letter-spacing: 0.1em; padding: 3px 10px; border: 1px solid #3A352F; border-radius: 999px; color: #9C9284">[Country]</span>
-</div>
-<a class="face" href="https://docs.google.com/forms/d/e/1FAIpQLSeq4h5OUmRQ2C-wR5duyi3NRlO6YwA0jF2a0hkW80NH1950JQ/viewform" target="_blank" rel="noopener" style="display: flex; flex-direction: column; align-items: center; gap: 4px; width: 168px; text-decoration: none; text-align: center">
-<span aria-hidden="true" style="width: 148px; height: 148px; border-radius: 50%; border: 2px dashed #5A5248; display: flex; align-items: center; justify-content: center; font-size: 44px; font-weight: 300; color: #9C9284; margin-bottom: 12px; box-sizing: border-box">+</span>
-<span style="font-family: 'Noto Serif KR', serif; font-size: 18px; color: #C9BFB0">Your face here next</span>
-<span style="margin-top: 8px; font-size: 13px; color: #E8B48F">Join as a filmmaker →</span>
-</a>
-</div>
+<p style="margin: 64px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; font-size: 15px; color: #9C9284"><span>30 countries, 30 filmmakers will fill these circles.</span><a href="https://docs.google.com/forms/d/e/1FAIpQLSeq4h5OUmRQ2C-wR5duyi3NRlO6YwA0jF2a0hkW80NH1950JQ/viewform" target="_blank" rel="noopener" style="color: #E8B48F; text-decoration: none; padding: 8px 18px; border: 1.5px dashed #5A5248; border-radius: 999px">+ Join as a filmmaker →</a></p>
 </section>
 
 
