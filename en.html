@@ -158,9 +158,11 @@ a{color:inherit}
 <div style="margin-top: 44px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
 <a class="btn btn-fill" href="https://docs.google.com/forms/d/e/1FAIpQLSeq4h5OUmRQ2C-wR5duyi3NRlO6YwA0jF2a0hkW80NH1950JQ/viewform" target="_blank" rel="noopener">Join the 30-country project →</a>
 <a class="btn btn-line" href="about-en.html">The whole project →</a>
-<a class="btn btn-line" href="https://paypal.me/aporia1993" target="_blank" rel="noopener">Donate via PayPal →</a>
 </div>
-<button type="button" data-done="Copied" onclick="navigator.clipboard.writeText('3333-36-4526499');this.lastElementChild.textContent=this.dataset.done" style="margin-top: 22px; background: none; border: 1px solid rgba(247,245,240,.5); color: #F7F5F0; border-radius: 6px; padding: 10px 16px; font: inherit; font-size: 14.5px; cursor: pointer">Bank transfer in Korea · KakaoBank 3333-36-4526499 (Aporia International Village Film Festival) · <span>Copy</span></button>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
+<a href="https://paypal.me/aporia1993" target="_blank" rel="noopener" aria-label="PayPal" style="display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-width: 220px; padding: 12px 22px; border-radius: 6px; text-decoration: none; border: 0; cursor: pointer; font: inherit; line-height: 1.25; background: #FFC439; color: #003087"><span style="font-size: 18px; font-weight: 700">PayPal</span><span style="font-size: 13px; font-weight: 600">Donate from abroad</span></a>
+<button type="button" data-done="Copied" onclick="navigator.clipboard.writeText('3333-36-4526499');this.querySelector('.cp').textContent=this.dataset.done" aria-label="KakaoBank" style="display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-width: 220px; padding: 12px 22px; border-radius: 6px; text-decoration: none; border: 0; cursor: pointer; font: inherit; line-height: 1.25; background: #FEE500; color: #191919"><span style="font-size: 18px; font-weight: 700">KakaoBank</span><span style="font-size: 13px; font-weight: 600">Bank transfer in Korea · 3333-36-4526499 · <span class="cp" style="text-decoration: underline">Copy</span></span></button>
+</div>
 </div>
 </section>
 <footer style="padding: 36px clamp(20px, 5vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; font-size: 14px; color: #524F48; border-top: 1px solid #DFDBD2">
