@@ -33,7 +33,6 @@ a{color:inherit}
 .seat.empty:hover .c{border-color:#B84A27;background:#F3E6DC;color:#B84A27;transform:scale(1.08)}
 .seat.me .c{border:2px solid #B84A27;overflow:hidden}
 .seat.me:hover .c{transform:scale(1.08)}
-@media (max-width:640px){.seats{grid-template-columns:repeat(10,1fr);gap:8px}}
 .bento{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:clamp(150px,17vw,250px);gap:8px}
 .bento figure{position:relative;margin:0;overflow:hidden;border-radius:6px}
 .bento img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
@@ -41,7 +40,7 @@ a{color:inherit}
 .bento figcaption{position:absolute;left:10px;bottom:10px;right:10px;width:fit-content;max-width:calc(100% - 20px);padding:6px 10px;border-radius:6px;background:rgba(28,27,24,.72);color:#F7F5F0;font-size:12.5px;line-height:1.4}
 .big{grid-column:span 2;grid-row:span 2}
 .zoomable{cursor:zoom-in}
-@media (max-width:900px){.seats{grid-template-columns:repeat(3,1fr)}.seat .c{width:88px;height:88px}}
+@media (max-width:900px){.seats{grid-template-columns:repeat(10,1fr);gap:8px}}
 @media (max-width:640px){.nav .anc{display:none}.bento{grid-template-columns:repeat(2,1fr)}.big{grid-column:span 2;grid-row:span 1}.why{flex-direction:column}}
 </style>
 <style>img{max-width:100%}html{scroll-behavior:smooth}</style>
